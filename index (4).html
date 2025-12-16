@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia de la Fórmula 1</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🏁 F1 HISTORIA</div>
+        <nav>
+            <a href="#inicio">INICIO</a>
+            <a href="#epocas">ÉPOCAS</a>
+            <a href="#pilotos">PILOTOS</a>
+            <a href="#contacto">CONTACTO</a>
+        </nav>
+    </header>
+
+    <section id="carrusel-section">
+        <div class="slider-container">
+            <div class="slide fade" style="background-image: url('imagen1.jpg');">
+                <div class="caption">Época de los Inicios (1950s)</div>
+            </div>
+            <div class="slide fade" style="background-image: url('imagen2.jpg');">
+                <div class="caption">La Era del Turbo (1980s)</div>
+            </div>
+            <div class="slide fade" style="background-image: url('imagen3.jpg');">
+                <div class="caption">Dominio de Schumacher (2000s)</div>
+            </div>
+            
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </section>
+
+    <main class="content-grid">
+        <article class="card">
+            <h2>🏎️ Nacimiento de la F1</h2>
+            <p>El Campeonato Mundial de Pilotos se inauguró en 1950 en Silverstone. Conoce a Fangio y el inicio de la leyenda...</p>
+            <a href="#">Leer más</a>
+        </article>
+
+        <article class="card">
+            <h2>🚀 Tecnología y Aerodinámica</h2>
+            <p>Desde el efecto suelo hasta los híbridos actuales, la F1 siempre ha sido un laboratorio de innovación tecnológica.</p>
+            <a href="#">Leer más</a>
+        </article>
+
+        <article class="card">
+            <h2>🏆 Récords y Leyendas</h2>
+            <p>Un vistazo a los pilotos más exitosos: Senna, Prost, Schumacher, y Hamilton. Sus historias, sus rivalidades...</p>
+            <a href="#">Leer más</a>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Historia F1 - Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

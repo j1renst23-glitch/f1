@@ -1,0 +1,152 @@
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1a1a1a; /* Fondo muy oscuro */
+    color: #f0f0f0; /* Texto claro */
+    line-height: 1.6;
+}
+
+/* --- CABECERA --- */
+header {
+    background-color: #000;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #e10600; /* Color de acento (rojo F1) */
+    font-family: 'Oswald', sans-serif;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #fff;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #e10600; /* Hover rojo */
+}
+
+/* --- CARRUSEL (SLIDER) --- */
+#carrusel-section {
+    position: relative;
+    max-width: 100%;
+    margin-bottom: 40px;
+}
+
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    height: 60vh; /* Altura del carrusel */
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: opacity 0.5s ease-in-out;
+    position: relative;
+}
+
+.slide:first-child {
+    display: block; /* Muestra la primera imagen al inicio */
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 15px 30px;
+    font-size: 2em;
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Flechas de Navegación */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(225, 6, 0, 0.8); /* Hover rojo */
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 0 50px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background-color: #2e2e2e;
+    padding: 25px;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid #e10600;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #e10600;
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid #fff;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    color: #aaa;
+    margin-top: 30px;
+}
